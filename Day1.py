@@ -114,7 +114,7 @@ pairs = []
 for singleID in counts:
     count = counts[singleID]
     pairs.append([count, singleID])
-
+pairs.sort(reverse=True)
 mostCommonID = pairs[0][1]
 nextMostCommonID = pairs[1][1]
 thirdMostCommonID = pairs[2][1]
