@@ -122,5 +122,5 @@ thirdMostCommonID = pairs[2][1]
 answer = mostCommonID * nextMostCommonID * thirdMostCommonID
 
 print("Top 3 most common IDs:", pairs[0], pairs[1], pairs[2])
-print("Answer: " + str(answer)
+print("Answer: " + str(answer))
 
