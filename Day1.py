@@ -102,10 +102,17 @@ IDs = [
     271, 792, 230, 821, 538, 226, 237, 623, 445, 336, 950, 613, 411, 934, 509, 278, 268, 
 ]
 
-counts = {} 
-for singleID in IDs:
-    if singleID in counts:
-        counts[singleID]+=1
+# Ok so this code is me building a dictionary that counts how many time each ID appears in ids. 
+counts = {} # Empty dictionary
+for singleID in IDs: # loops through the whole list
+    if singleID in counts: # checks for previous entries
+        counts[singleID]+=1 # adds one if there is
     else:
-        counts[item_id]=1
+        counts[singleID]=1 # creates a new counter if not already within the dictionary
+
+pairs = []
+for singleID in counts:
+    count = counts[singleID]
+    pairs.append([count, singleID])
+
 
