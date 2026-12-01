@@ -126,5 +126,6 @@ print("Answer: " + str(answer))
 
 # GOT IT
 # PART 1 Ans: 687028804
+# PART 2 Ans: 312967830
 
 # Part 2 Chall: Required me to put the ID product of the three least common. Easy, just change my .sort(reverse=True) to .sort() for reverse order. Python by default sorts in ascending order so if you change the parameter to nothing, you beat the challenge!
