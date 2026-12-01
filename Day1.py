@@ -1,4 +1,4 @@
-# numbers input from day 1 input + file creation just to show that I have a place to store the god awful long list
+# numbers input from day 1 input to show that I have a place to store the god awful long list
 IDs = [
     404, 369, 631, 928, 766, 160, 488, 792, 537, 425, 610, 315, 169, 907, 959, 125, 429, 713, 737, 842,
     595, 863, 862, 336, 142, 735, 947, 855, 711, 730, 833, 182, 432, 452, 295, 555, 199, 247, 301, 593,
@@ -102,4 +102,10 @@ IDs = [
     271, 792, 230, 821, 538, 226, 237, 623, 445, 336, 950, 613, 411, 934, 509, 278, 268, 
 ]
 
+counts = {} 
+for singleID in IDs:
+    if singleID in counts:
+        counts[singleID]+=1
+    else:
+        counts[item_id]=1
 
