@@ -124,3 +124,7 @@ answer = mostCommonID * nextMostCommonID * thirdMostCommonID
 print("Top 3 most common IDs:", pairs[0], pairs[1], pairs[2])
 print("Answer: " + str(answer))
 
+# GOT IT
+# PART 1 Ans: 687028804
+
+# Part 2 Chall: Required me to put the ID product of the three least common. Easy, just change my .sort(reverse=True) to .sort() for reverse order. Python by default sorts in ascending order so if you change the parameter to nothing, you beat the challenge!
