@@ -31,7 +31,7 @@ for stepNum in range(len(allFatherInput)):
         if counts[i]>0:
             distance = (i-p % 6) % 6
             if distance==0:
-                dist = 6
+                distance = 6
             if distance > best_distance:
                 best_distance = distance
                 best_index = i
