@@ -1,9 +1,9 @@
 # Day 2 yay, Part 1
-c = "roygbv" # this is the basic string cycle and it's ordered by index 0=r to 5=v
+colorOrder = "roygbv" # this is the basic string cycle and it's ordered by index 0=r to 5=v
 p = d = 0 # created two variables at once in order to make the position be tracked by p and the distance tracked by d 
 for i in (
     "vbrvvbbvvrrbrgrgbvvvogobborbvbrggvvgrvbbvgbbbrrvbvbrgvvbrrbgbvbrovvvvoovvbvgorvvbvgbrbvbbrbrgrrrovvorbgrgbrvbvrrrvvvvrobbvrvborrrvbvrvvvorvrgbrbbbgvobbvvvgbobbggbggrrgbovogogvovogrogrvrgvbogbrgbgvorrboggvvvbvvggvvgggvbvorbrbvbvgbrrrvvbvbbgvvvbvbgbobgbgbvvrgroovrvbgbbrbrgbvvogvrrbgbbrvvvoorrrbbrgrgvggvvoovvgvogvbbgbvrvvvgrrbvbrovogbvvovgbgorbrggbrrbrvbrovbvvbrvorgvvrbgvvvoorbbgrvbbbrbrbbgvrrorvvrrbbbovgvrbvbrgbvbbvrvggrbovgbvvrvvvvovbvvorrrvvggogrbbvgbvovggbbgbrrvgrvvrrbovvrrbvvrvgvorobgvbobgrbggvvvbvgbggbrvvoovgbgvvrgrbvvvrrbborbbororvgvbbrrvvbbogrrvvbvobbrbbrvvbvvovvovbovbrbrgbgvbrgrvovvvvrgorrbgbbrgbbbbgrrbgrorrborvvbovovrbgogbgvbvbrrggrvbrbovrbvvrbrovgbgogvbovrrvrgbgrvvvrbggovbbbobbgogrvoovrgrrbobgvrbbbrvrbogbrrvbrovgggggbrovrbvvrbrrbgbvvbvorvbovgbgrgobobrobvvvgbggvboovrrvvbbbgbrvrbbvbbrbgrrbvvvbgvggoborvbbvboobgbbvbogbrrovoobbgvbrvgvborrgrrvvvbovovobrrbovgrvbrgvvgvvbovrgvobvrrvbrgbobbvvbbrgrorvrobbrbbvogbrvbbbvrgrovbvgvvoobobgogoogbbobggrbvrgvvrgbvvbvbgvbobroobobrbvrvbvrbgggovogvrgrbgrovrrvvbbgrrrgbvgrbobbv"):
-      step = (c.index(i) - p % 6) % 6 or 6
+      step = (colorOrder.index(i) - p % 6) % 6 or 6
       p+=step # changes position
       d+=step # adds step to the total distance
 # for loop loops through whole string and calculates how many points forward the robot moves to reach the next i, c.index(i) = finds position, p%6 finds color index 
@@ -22,3 +22,22 @@ for color in colors:
 
 p=0
 d=0
+
+for stepNum in range(len(allFatherInput)):
+    best_distance=0
+    best_index=-1
+    
+    for i in range(6):
+        if counts[i]>0:
+            distance = (i-p % 6) % 6
+            if distance==0:
+                dist = 6
+            if distance > best_distance:
+                best_distance = distance
+                best_index = i
+    counts[best_index]=counts[best_index]-1
+    p +=best_distance
+    d+=best_distance
+print(d)
+
+
