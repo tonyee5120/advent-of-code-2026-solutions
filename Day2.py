@@ -1,1 +1,2 @@
-# Blank until the challenge for Day 2 comes out
+# Day 2 yay, Part 1
+c = roygbv
