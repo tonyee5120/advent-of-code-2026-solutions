@@ -1,17 +1,15 @@
 n# Day 3 Part 1
-
 with open("input.txt") as file:
   grid = [line.strip() for line f if line.strip()]
-
 rows = len(grid)
 cols = len(grid[0]) 
 sqaures = 0
-
 for r in range(rows):
   for c in range(cols):
     for x in range(1, rows - r):
-      if c+x >=cols:
+      if c+x >=cols: 
         break
       if (grid[r][c] == "#" and grid[r][c+x] == "#" and grid[r+x][c] == "#" and grid[r+x][c+x] == "#"):
         squares+=1
+print(squares)
   
