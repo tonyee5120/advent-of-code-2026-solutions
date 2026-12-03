@@ -1,6 +1,6 @@
 # Day 3 Part 1
 with open("input.txt") as file:
-  grid = [line.strip() for line f if line.strip()]
+  grid = [line.strip() for line in f if line.strip()]
 rows = len(grid)
 cols = len(grid[0]) 
 sqaures = 0
