@@ -14,4 +14,6 @@ for r in range(rows):
 print(squares)
 
 # Cheesed it by making a loop for rows, cols, and size barriers. Then just checked to see if the four number symbols.
+
+# Part 2 (what even is this bruv)
   
