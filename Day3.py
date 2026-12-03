@@ -12,4 +12,6 @@ for r in range(rows):
       if (grid[r][c] == "#" and grid[r][c+x] == "#" and grid[r+x][c] == "#" and grid[r+x][c+x] == "#"):
         squares+=1
 print(squares)
+
+# Cheesed it by making a loop for rows, cols, and size barriers. Then just checked to see if the four number symbols.
   
