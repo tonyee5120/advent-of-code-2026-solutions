@@ -2,6 +2,8 @@
 
 with open("input.txt") as file:
   grid = [line.strip() for line f if line.strip()]
-  rows = len(grid)
-  cols = len(grid[0])
+
+rows = len(grid)
+cols = len(grid[0]) 
+trees 
   
