@@ -1,4 +1,4 @@
-n# Day 3 Part 1
+# Day 3 Part 1
 with open("input.txt") as file:
   grid = [line.strip() for line f if line.strip()]
 rows = len(grid)
