@@ -16,4 +16,10 @@ print(squares)
 # Cheesed it by making a loop for rows, cols, and size barriers. Then just checked to see if the four number symbols.
 
 # Part 2 (what even is this bruv)
+with open("input.txt") as file:
+  grid = [line.strip() for line in file if line.strip()]
+rows = len(grid)
+cols = len(grid[0])
+trees = [(r,c) for r in range(rows) for c in range(cols) if grid[r][c]=="#"]
+tree_set = set(trees
   
