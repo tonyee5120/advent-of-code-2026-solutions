@@ -32,4 +32,4 @@ for r1, c1 in trees:
     if(r1-dc, c1+dr) in tree_set and (r2-dc, c2+dr) in tree_set:
       squares+=1
     print(squares // 4)
-      
+    # prints output weird but we ball
