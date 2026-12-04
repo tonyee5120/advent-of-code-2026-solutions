@@ -15,4 +15,7 @@ for barcode in barcodes:
         stamp+=letters[0]
       else:
         stamp+="r"
+    repeated = (stamp*len(barcode))[:len(barcode)]
+
+
   
