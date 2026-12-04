@@ -16,6 +16,17 @@ for barcode in barcodes:
       else:
         stamp+="r"
     repeated = (stamp*len(barcode))[:len(barcode)]
+    match = True
+    for i in range(len(barcode)):
+      if barcode[i] != "?" and barcade[i] != repeated[i]
+      match = False
+      break
+
+    if match:
+      total+=size
+      break
+
+print("Total:", total)
 
 
   
