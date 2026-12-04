@@ -10,4 +10,9 @@ for barcode in barcodes:
     for i in range(size):
       column=barcode[i::size]
       letters = column.replace("?", "")
-      
+
+      if len(letters)>0:
+        stamp+=letters[0]
+      else:
+        stamp+="r"
+  
