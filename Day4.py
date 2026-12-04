@@ -1,29 +1,29 @@
 # 4 Days into AOC :D
 # Part 1, input.txt is a local file on my machine
 with open("input.txt") as file:
-  barcodes = file.read().strip().splitlines()
-total = 0
+  barcodes = file.read().strip().splitlines() # got rid of all the crap around it
+total = 0 #shortest instruction length for each barcode
 for barcode in barcodes:
-  for size in range(1, len(barcode) + 1):
-    stamp = ""
-    for i in range(size):
-      column = barcode[i::size]
-      letters = column.replace("?", "")
-      if len(letters) > 0:
+  for size in range(1, len(barcode) + 1): #tests instruction lengths to fill up barcode by going small to big
+    stamp = "" #empty letters
+    for i in range(size): # picks each instruction slot
+      column = barcode[i::size] #gravs every size mark's character at i, since all remainders have the same slot
+      letters = column.replace("?", "") # removes ? 
+      if len(letters) > 0: # if theres a known color use that as the first instruction
         stamp += letters[0]
       else:
-        stamp+="r"
-    repeated=(stamp * len(barcode))[: len(barcode)]
-    match = True
-    for i in range(len(barcode)):
+        stamp+="r" #if all ?, picks any valid color "r"
+    repeated=(stamp * len(barcode))[: len(barcode)] #repeats the stamp and slices with string rules to make the same length
+    match = True # repeated works until there isn't a match
+    for i in range(len(barcode)): #just a fail check loop
       if barcode[i] != "?" and barcode[i] != repeated[i]:
         match = False
         break
-    if match:
+    if match: #runs only if every one matched
       total += size
       break
 
-print("Total:", total)
+print("Total:", total) # sum of all barcodes
 
 
   
