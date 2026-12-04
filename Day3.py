@@ -21,5 +21,15 @@ with open("input.txt") as file:
 rows = len(grid)
 cols = len(grid[0])
 trees = [(r,c) for r in range(rows) for c in range(cols) if grid[r][c]=="#"]
-tree_set = set(trees
-  
+tree_set = set(trees)
+squares = 0
+for r1, c1 in trees:
+  for r2, c2 in trees:
+    if (r1, c1) == (r2, c2):
+      continue
+    dr = r2-r1
+    dc = c2-c1
+    if(r1-dc, c1+dr) in tree_set and (r2-dc, c2+dr) in tree_set:
+      squares+=1
+    print(squares // 4)
+      
