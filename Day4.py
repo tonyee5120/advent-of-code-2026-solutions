@@ -25,5 +25,19 @@ for barcode in barcodes:
 
 print("Total:", total) # sum of all barcodes
 
+# part 2 
+with open("input.txt") as file:
+  barcodes = file.read().strip().splitlines()
+
+giant_barcode = ""
+for barcode in barcodes:
+  giant_barcode+=barcode
+
+for size in range(1, len(giant_barcode)+1):
+  doesTSWork = True
+  for i range(size):
+      column 
+
+
 
   
