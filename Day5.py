@@ -35,3 +35,10 @@ for i in range(3):
   for val in front:
     for button in buttons:
       result=press_button(val, btn)
+      nextfront.add(result)
+      reachable.add(result)
+
+print("Total reachable numbers:", len(reachable)) 
+print("Sum:", sum(reachable))
+      
+
