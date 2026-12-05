@@ -35,20 +35,19 @@ for barcode in barcodes:
 
 for size in range(1, len(giant_barcode)+1):
   doesTSWork = True
-  for i range(size):
+  for i in range(size):
       column = giant_barcode[i::size]
       letters = column.replace("?", "")
 
       if len(letters)>0:
         firstLetter=letters[0]
-        if letters!=firstLetter*len(letters):
+        if letters!=firstLetter * len(letters):
           doesTSWork = False
           break
 
-if works:
-  print("Part 2:", size)
-  break
-
+  if doesTSWork:
+    print("Part 2: ", size)
+    break
   
 
 
