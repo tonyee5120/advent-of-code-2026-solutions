@@ -21,5 +21,17 @@ if inner.startswith("*"):
 if innter.startsiwth("/"):
   d = int(inner[1:])
   return value // d
-  
-   
+
+if value==0:
+  return int(inner)
+return int(str(value)+inner)
+
+def weirdNumbers():
+  reachable = {0}
+  front = {0}
+
+for i in range(3):
+  nextfront = set()
+  for val in front:
+    for button in buttons:
+      result=press_button(val, btn)
