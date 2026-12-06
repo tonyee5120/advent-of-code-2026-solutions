@@ -43,3 +43,48 @@ def weirdNumbers():
 
 
 weirdNumbers()
+
+# Part 2
+def press_button(value, button):
+    inner = button[1:-1]
+
+    if inner == "oct":
+        nxt = int(oct(value)[2:])
+    elif inner == "bksp":
+        nxt = value // 10
+    elif "->" in inner:
+        old, new = inner.split("->", 1)
+        nxt = int(str(value).replace(old, new))
+    elif inner.startswith("*"):
+        nxt = value * int(inner[1:])
+    elif inner.startswith("/"):
+        nxt = value // int(inner[1:])
+    elif value == 0:
+        nxt = int(inner)
+    else:
+        nxt = int(str(value) + inner)
+
+    return nxt if nxt <= MAX_VALUE else value
+
+
+def all_weird_numbers():
+    reachable = {0}
+    front = {0}
+
+    while front:
+        nextfront = set()
+        for val in front:
+            for button in BUTTONS:
+                result = press_button(val, button)
+                if result not in reachable:
+                    reachable.add(result)
+                    nextfront.add(result)
+        front = nextfront
+
+    print("Total reachable numbers:", len(reachable))
+    print("Sum:", sum(reachable))
+
+
+all_weird_numbers()
+
+
