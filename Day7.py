@@ -8,4 +8,12 @@ for line in lines:
   editedLine = line.strip()
   if editedLine = "":
     instructions.append(editedLine)
-  
+
+# Stores known locations throughout the input
+coords = {}
+while "SHOVEL" not in coords:
+  progress = False
+
+for instruction in instructions:
+  parts = line.split()
+  name = parts[0]
