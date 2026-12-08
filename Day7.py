@@ -37,4 +37,22 @@ elif parts[3] == "from":
     coords[name]=(ox+int(dxstr), oy+int(dystr))
     progress=True
 # Rule 3: "<NAME> is between <A> and <B>" -> find the halfway point between A and B
-
+elif parts[2]=="between":
+  a=parts[3]
+  b=parts[5]
+  # Only solve if we already know both a and b
+  ax, ay = coords[a]
+  bx, by = coords[b]
+  # //2 gives a clean whole number for the midpoint
+  middleOFX=(ax+bx)//2
+  middleOFY=(ay+by)//2
+  coords[name]=(middleOFX, middleOFY)
+  progress=True
+# Stops it if we can't figure ts out icl bc day 7 be buggin
+if not progress:
+  print("Screw ts 67")
+  break
+# Print the final answer once we find out what shovel is
+if "SHOVEL" in coords:
+  shovelXplace, shovelYplace = coords["SHOVEL"]
+  print("Shovel x and y: " + str(shovelXplace) + str(shovelYplace))
