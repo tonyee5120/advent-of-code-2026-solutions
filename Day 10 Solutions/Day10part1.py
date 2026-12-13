@@ -23,6 +23,15 @@ def solve(g):
         if st in seen and seen[st] <= cost:
             continue
         seen[st] = cost
-        
+    for i, (r, c) in enumerate(st):
+            for nr, nc in ((r-1,c),(r+1,c),(r,c-1),(r,c+1)):
+                if 0 <= nr < R and 0 <= nc < C and g[nr][nc] != "#" and (nr, nc) not in st:
+                    nxt = tuple(sorted(st[:i] + ((nr, nc),) + st[i+1:]))
+                    pq.append((cost + 1 + h(nxt), cost + 1, nxt))
+
+ans = 1
+for blk in open("input.txt").read().strip().split("\n\n"):
+    if blk.strip(): ans *= solve(blk.splitlines())
+print(ans)
         
   
