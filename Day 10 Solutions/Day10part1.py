@@ -14,6 +14,15 @@ def solve(g):
                 if 0 <= nr < R and 0 <= nc < C and g[nr][nc] != "#" and (nr, nc) not in d:
                     d[(nr, nc)] = d[(r, c)] + 1; q.append((nr, nc))
         dists.append(d)
-   
+    h = lambda s: min(sum(dists[j].get(p, 10**9) for p, j in zip(s, perm)) for perm in permutations(range(len(shs)), len(s)))
+    pq, seen = [(h(bots), 0, tuple(sorted(bots)))], {}
+    while pq:
+        pq.sort(); _, cost, st = pq.pop(0)
+        if all(g[r][c] == "S" for r, c in st):
+            return cost
+        if st in seen and seen[st] <= cost:
+            continue
+        seen[st] = cost
+        
         
   
