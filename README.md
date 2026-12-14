@@ -22,7 +22,7 @@ My stars and work in progress for 2026 [Advent Of Code](https://adventofcode.com
 |  6   |  Obscured Airfield  | ⭐ ⭐ | 
 |  7   |     Lava Flows      | ⭐ ⭐ | 
 |  8   |      Word Pass      | ⭐ ⭐ |     
-|  9   |   Peaceful Parlor   |   ⭐  | 
+|  9   |   Peaceful Parlor   | ⭐ ⭐ |  
 |  10  |     Icy Expanse     |        |    
-|  11  | Sprawling Warehouse |   ⭐  |
+|  11  | Sprawling Warehouse |   ⭐  |  
 |  12  |Unfathomable Workshop|        |    
